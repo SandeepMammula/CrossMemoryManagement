@@ -1,0 +1,21 @@
+# Virtual environment directory (common names)
+# If you use venv or virtualenv, these directories should be ignored.
+
+.venv/
+
+.env
+
+# Python cache directories
+__pycache__/
+
+# ----------------------------------------------------------------------
+# Alembic Database Migration
+# ----------------------------------------------------------------------
+# Ignore Alembic's temporary history file
+.alembic_history
+
+# Ignore empty placeholder files (if created)
+alembic/versions/.empty
+
+# If alembic.ini contains secrets (otherwise, commit it)
+# alembic.ini
